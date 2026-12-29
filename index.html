@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cuaderno & Estante — Inicio</title>
+    <link rel="stylesheet" href="./css/custom.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Cuaderno &amp; Estante</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="py-5 bg-light border-bottom">
+      <div class="container text-center">
+        <h1 class="display-5 fw-bold">Reseñas y lecturas recomendadas</h1>
+        <p class="lead text-muted mb-4">Un espacio para compartir notas, clásicos y descubrimientos literarios.</p>
+        <!-- Botón que activa el componente extra 1: Offcanvas -->
+        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#notasLateral" aria-controls="notasLateral">
+          Ver notas de lectura
+        </button>
+      </div>
+    </header>
+
+    <!-- Catálogo con Grid responsivo -->
+    <main class="container my-5">
+      <h2 class="mb-4">Lecturas destacadas</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title h5">Los hermanos Karamázov</h3>
+              <p class="card-text text-muted">Novela coral ambientada en la rusia del siglo XIX que gira en rono a la familia Karamazov y el asesinato de su patriarca, Fiodor, pavlovich -hombre cinico y provocador- detonando una investigacion judicial como un choque moral entre sus hijos.</p>
+              <span class="badge bg-secondary">Clásico</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title h5"></h3>
+              <p class="card-text text-muted">Reflexiones sobre práctica deliberada y aprendizaje profundo. </p>
+              <span class="badge bg-secondary">Ensayo sobre aprendizaje deliberado, observacion de oficios y construccion de criterio tecnico a largo plazo</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title h5">La Odisea</h3>
+              <p class="card-text text-muted">Un viaje épico clásico sobre identidad y perseverancia. poema sobre el largo regreso de Odiseo a Itaca y las pruebas de ingenio y resistencia que enfrenta en el camino.</p>
+              <span class="badge bg-secondary">Poesía épica</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Componente extra 1: Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="notasLateral" aria-labelledby="notasLateralLabel">
+      <div class="offcanvas-header">
+        <h2 class="offcanvas-title h5" id="notasLateralLabel">Notas rápidas</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+      </div>
+      <div class="offcanvas-body">
+        <p>Este panel lateral usa el componente <strong>Offcanvas</strong> de Bootstrap para mostrar avisos o recomendaciones sin saturar la página principal.</p>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">Meta del mes: 3 lecturas comentadas</li>
+          <li class="list-group-item">Próxima reseña: Psicología y hábitos</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer class="py-4 bg-light border-top text-center text-muted">
+      <div class="container">
+        <small>&copy; 2026 Cuaderno &amp; Estante</small>
+      </div>
+    </footer>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
